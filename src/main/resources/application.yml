@@ -1,0 +1,16 @@
+quarkus:
+  datasource:
+    db-kind: postgresql
+    username: posts
+    password: posts
+    jdbc:
+      url: jdbc:postgresql://localhost:5432/posts
+  hibernate-orm:
+    database:
+      generation: update
+    log:
+      sql: true
+  log:
+    category:
+      "org.hibernate.SQL":
+        level: DEBUG
